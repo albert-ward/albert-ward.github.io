@@ -50,6 +50,8 @@ jobs:
         uses: xu-cheng/latex-action@v4
         with:
           working_directory: cv-src
+          # Like Overleaf: keep going past minor errors instead of halting.
+          args: "-pdf -f -file-line-error -interaction=nonstopmode"
           root_file: |
             academic_cv.tex
             website_resume.tex
