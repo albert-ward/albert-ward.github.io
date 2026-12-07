@@ -27,3 +27,8 @@
 .navbar-brand .font-weight-bold {
   font-weight: 400 !important;
 }
+
+// Profile photo: a slightly squarer oval than the theme's 50% circle crop
+.profile img.rounded-circle {
+  border-radius: 42% !important;
+}
