@@ -23,7 +23,7 @@ My current projects look at the political divide between cities and the countrys
 
 <!--ADD AFTER FIRST SENTENCE: I’m writing a book too: *Our Land: Why We Love Where We Live, and Why We Fight Over It* (out 2029).  -->
 
-I’m curently a Postdoctoral Fellow in Politics at the University of Cambridge. Before that I did my PhD at Oxford and taught at Jesus College and Hertford College. I’ve also been a visiting fellow at Harvard, an elections analyst for the BBC, and a Senior Fellow at the polling company More in Common.
+I’m curently a Postdoctoral Fellow in Politics at the University of Cambridge. Before that I did my PhD at Oxford and lectured at Jesus College and Hertford College. I’ve also been a visiting fellow at Harvard, an elections analyst for the BBC, and a Senior Fellow at the polling company More in Common.
 
 You can find examples of my work in [`_pages/research.md`]({{ '/research/' | relative_url }}) and [`_pages/repositories.md`]({{ '/repositories/' | relative_url }}).
 
